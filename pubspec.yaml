@@ -62,37 +62,15 @@ flutter:
     - assets/plaza_bg.png
     - assets/친구.png
     - assets/물음표.png
-    - assets/유아기호.png
-    - assets/모래기호.png
-    - assets/권니오.png
-    - assets/틈새기호.png
-    - assets/벚꽃기호.png
-    - assets/꿀잠건호&승혁.png
-    - assets/멋쟁이현.png
-    - assets/신나기호.png
-    - assets/유령기호.png
-    - assets/이잉이현.png
-    - assets/창가기호.png
-    - assets/헤헤기호.png
-    - assets/찌릿건호.png
-    - assets/곤지암건호.png
-    - assets/꿀꺽가현.png
-    - assets/건호기호사이.png
-    - assets/두쫀예.png
-    - assets/부담이현.png
-    - assets/가족사진.png
-    - assets/만족기호.png
-    - assets/키움예서&가현.png
-    - assets/빠샤건호.png
-    - assets/흑백성현.png
-    - assets/단추성현.png
-    - assets/기절성현.png
-    - assets/거만성현.png
-    - assets/에일리언진수.png
-    - assets/빵긋건호.png
-    - assets/마스크진수.png
-    - assets/오리진수.png
-    - assets/팝콘용현.png
+    - assets/플레이브.png
+    - assets/예라인.png
+    - assets/노라인.png
+    - assets/밤라인.png
+    - assets/예준.png
+    - assets/노아.png
+    - assets/밤비.png
+    - assets/은호.png
+    - assets/하민.png
     - .env
 
 
